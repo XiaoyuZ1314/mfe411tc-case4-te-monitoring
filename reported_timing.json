@@ -1,0 +1,42 @@
+{
+  "cpu": "Intel64 Family 6 Model 158 Stepping 10, GenuineIntel",
+  "numpy": "2.4.6",
+  "times": {
+    "0": [
+      [
+        0.9615,
+        0.9743999999999999,
+        1.0889
+      ],
+      [
+        31.977769070010453,
+        32.47612330198537,
+        33.09451410658307
+      ]
+    ],
+    "2": [
+      [
+        4.9991,
+        5.0655,
+        5.3338
+      ],
+      [
+        40.80754963427378,
+        41.46859979101359,
+        42.24375653082549
+      ]
+    ]
+  },
+  "protocol": {
+    "DYNAMIC_LAG": 2,
+    "FIT_END": 350,
+    "VALIDATION_END": 450,
+    "VARIANCE_RETAINED": 0.95,
+    "SCALE_QUANTILE": 0.99,
+    "TARGET_FALSE_ALARM_RATE": 0.02,
+    "ONSET": 160,
+    "SAMPLE_MINUTES": 3,
+    "WARMUP_ROUNDS": 2,
+    "MEASURED_ROUNDS": 20
+  }
+}

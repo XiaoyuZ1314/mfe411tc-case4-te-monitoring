@@ -1,0 +1,8 @@
+/data/
+/features/
+/labels.csv
+/TE_project/
+/results/
+.venv/
+__pycache__/
+*.py[cod]
